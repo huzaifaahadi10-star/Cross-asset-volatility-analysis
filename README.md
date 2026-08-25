@@ -28,18 +28,19 @@ This project pulls all three onto the same trading calendar and asks: how do the
 
 ```
 cross-asset-volatility-analysis/
-├── notebooks/
-│   └── day1_data_acquisition.ipynb
+├── cross-asset-volatility-analysis.ipynb   # single running notebook, updated day by day
 ├── data/              # raw data excluded — re-pull anytime via yfinance
 ├── .gitignore
 └── README.md
 ```
 
+This is one notebook that grows section by section as the project progresses — each day's work is added as a new, clearly headed section rather than split into separate files. Scroll to the matching header for whichever day you're looking for.
+
 ## ▶️ How to Follow Along
 
 This project is built and run in **Kaggle Notebooks** — no local setup needed to reproduce it.
 
-1. Open the notebook: [`day1_data_acquisition.ipynb`](notebooks/day1_data_acquisition.ipynb)
+1. Open the notebook: [`cross-asset-volatility-analysis.ipynb`](cross-asset-volatility-analysis.ipynb)
 2. Fork it on Kaggle, or copy the cells into your own environment
 3. It pulls fresh NVDA / S&P 500 / BTC data live via `yfinance`, so no static files to download first
 
